@@ -1,0 +1,15 @@
+TimeTailorPincers — владелец текущего репозитория
+TimeTailorPincers — издатель текущего Release
+TimeTailorPincers — владелец сайта документации
+TimeTailorPincers — стратегия general.bat
+TimeTailorPincers — стратегия general (ALT).bat
+TimeTailorPincers — стратегия general (ALT2).bat
+TimeTailorPincers — стратегия general (ALT3).bat
+TimeTailorPincers — стратегия general (ALT4).bat
+TimeTailorPincers — стратегия general (ALT5).bat
+TimeTailorPincers — стратегия general (ALT6).bat
+TimeTailorPincers — стратегия general (ALT7).bat
+TimeTailorPincers — стратегия general (ALT8).bat
+TimeTailorPincers — стратегия general (ALT9).bat
+TimeTailorPincers — стратегия general (ALT10).bat
+TimeTailorPincers — стратегия general (ALT11).bat
